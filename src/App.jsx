@@ -25,6 +25,7 @@ const PROJECTS = [
   { title: 'Simple Pong', img: '/assets/projects/simple-pong.png', live: 'https://not-so-impressive-pong.netlify.app/', code: 'https://github.com/Valloiced/pong' },
   { title: 'Simple Snake Game', img: '/assets/projects/snake-game.png', live: 'https://snake-game-by-vince.netlify.app/', code: 'https://github.com/Valloiced/Snake-game-canvas' },
   { title: 'TravelTrove', img: '/assets/projects/traveltrove.png', live: 'https://traveltrove-al.netlify.app', code: 'https://github.com/Valloiced/travel-trove' },
+  { title: 'ECHO', img: '/assets/projects/echo.png', live: 'https://echo-game.netlify.app/', code: 'https://github.com/Valloiced/echo-game' },
 ];
 
 const SKILLS = {
