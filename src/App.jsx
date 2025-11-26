@@ -82,7 +82,7 @@ function Header({ onOpenMobile, onNavigate }) {
           <button onClick={onOpenMobile} className="md:hidden p-2 rounded-md hover:bg-slate-100 dark:hover:bg-slate-700">
             <MenuIcon />
           </button>
-          <a href="mailto:hellohello89daw@gmail.com" className="hidden sm:inline-block px-3 py-1.5 rounded-md border border-slate-200 dark:border-slate-700 text-sm">Contact</a>
+          <a href="mailto:vinhs1605@gmail.com" className="hidden sm:inline-block px-3 py-1.5 rounded-md border border-slate-200 dark:border-slate-700 text-sm">Contact</a>
         </div>
       </div>
     </header>
@@ -110,7 +110,7 @@ function MobileMenu({ open, onClose, onNavigate }) {
               <button onClick={() => { onNavigate('#skills'); onClose(); }} className="text-left">Skills</button>
               <button onClick={() => { onNavigate('#projects'); onClose(); }} className="text-left">Projects</button>
               <button onClick={() => { onNavigate('/school'); onClose(); }} className="text-left">PnC</button>
-              <a href="mailto:hellohello89daw@gmail.com" className="mt-6 px-3 py-2 rounded bg-slate-100 dark:bg-slate-800 text-center">Contact</a>
+              <a href="mailto:vinhs1605@gmail.com" className="mt-6 px-3 py-2 rounded bg-slate-100 dark:bg-slate-800 text-center">Contact</a>
             </nav>
           </div>
           <div onClick={onClose} className="flex-1 bg-black/30" />
@@ -130,7 +130,7 @@ function Hero() {
 
           <div className="mt-6 flex gap-3">
             <a href="#projects" className="inline-flex items-center gap-2 px-4 py-2 rounded-md bg-indigo-600 text-white">See Projects</a>
-            <a href="mailto:hellohello89daw@gmail.com" className="inline-flex items-center gap-2 px-4 py-2 rounded-md border">Contact</a>
+            <a href="mailto:vinhs1605@gmail.com" className="inline-flex items-center gap-2 px-4 py-2 rounded-md border">Contact</a>
           </div>
 
           <ul className="mt-6 grid grid-cols-2 gap-2 text-sm text-slate-600">
@@ -170,15 +170,23 @@ function About() {
         </div>
         <div className="md:col-span-2">
           <h2 className="text-2xl font-semibold">About Me</h2>
-          <p className="mt-3 text-slate-700 dark:text-slate-300">A first-year college student aspiring to excel as a Full-stack Developer. Proficient in multiple languages and frameworks, I am dedicated to expanding my skills, seeking innovative projects, and collaborating in tech. My approach prioritizes clarity, accessibility and learning through building.</p>
+          <p className="mt-3 text-slate-700 dark:text-slate-300">A first-year college student aspiring to excel as a Full-stack Developer. Proficient in multiple languages and frameworks, I am dedicated to expanding my skills, seeking innovative projects, and collaborating in tech. My approach prioritizes clarity, accessibility, and learning through building.</p>
           <div className="mt-4">
             <a href="#projects" className="inline-block px-4 py-2 rounded-md bg-indigo-600 text-white">My Projects</a>
+          </div>
+
+          {/* Add placeholder contact information */}
+          <div className="mt-6 text-sm text-slate-500 dark:text-slate-400">
+            <p>Email: <span className="text-white">vinhs1605@gmail.com</span></p>
+            <p>Phone: <span className="text-white">+63 951 644 4109</span></p>
+            <p>Location: <span className="text-white">Philippines</span></p>
           </div>
         </div>
       </div>
     </section>
   );
 }
+
 
 function Skills() {
   const renderBrand = (src, i) => (
@@ -246,7 +254,14 @@ function Footer() {
   return (
     <footer className="mt-12 py-8 text-sm text-slate-500">
       <div className="max-w-6xl mx-auto px-4 text-center">
-        © {new Date().getFullYear()} Vince Sualog — Built with React
+        <p>© {new Date().getFullYear()} Vince Sualog — Built with React</p>
+
+        {/* Add placeholder contact information in footer */}
+        <div className="mt-4 text-sm">
+          <p>Email: <span className="text-white">vinhs1605@gmail.com</span></p>
+          <p>Phone: <span className="text-white">+63 951 644 4109</span></p>
+          <p>Location: <span className="text-white">Philippines</span></p>
+        </div>
       </div>
     </footer>
   );
