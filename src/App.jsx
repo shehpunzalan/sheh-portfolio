@@ -144,7 +144,7 @@ function Hero() {
           transition={{ delay: 0.15 }}
           className="relative flex justify-center"
         >
-          <div className="w-full max-w-sm aspect-square rounded-3xl overflow-hidden shadow-lg bg-slate-800/50">
+          <div className="w-full max-w-sm aspect-square rounded-3xl overflow-hidden shadow-lg">
             <img
               src="/assets/profile-img-r.png"
               alt="profile"
@@ -163,7 +163,7 @@ function About() {
     <section id="about" className="py-12 bg-slate-50 dark:bg-slate-900/40">
       <div className="max-w-6xl mx-auto px-4 grid grid-cols-1 md:grid-cols-3 gap-8 items-start">
         <div className="md:col-span-1 flex justify-center md:justify-start">
-          <div className="w-48 h-48 bg-white dark:bg-slate-800 rounded-2xl shadow p-3">
+          <div className="w-80 h-80 rounded-2xl shadow p-3">
             <img src="/assets/profile-img-v.png" className="w-full h-full object-cover object-top rounded-xl" />
           </div>
         </div>
@@ -181,7 +181,7 @@ function About() {
 
 function Skills() {
   const renderBrand = (src, i) => (
-    <div key={i} className="w-20 h-20 rounded-lg bg-white dark:bg-slate-800 shadow flex items-center justify-center p-3">
+    <div key={i} className="w-25 h-25 rounded-lg bg-white dark:bg-slate-500 shadow flex items-center justify-center p-3">
       <img src={src} alt="brand" className="max-h-10 object-contain" />
     </div>
   );
