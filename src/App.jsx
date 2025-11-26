@@ -2,6 +2,7 @@
 import React, { useEffect, useState } from 'react';
 // eslint-disable-next-line no-unused-vars
 import { motion, AnimatePresence } from 'framer-motion';
+import PnCPage from './PNCPage';
 
 // Simple icon components to avoid extra icon libs
 const MenuIcon = ({ className = 'w-6 h-6' }) => (
@@ -121,7 +122,7 @@ function MobileMenu({ open, onClose, onNavigate }) {
 
 function Hero() {
   return (
-      <section className="pt-12 pb-10 bg-[#030b1c] text-white">
+    <section className="pt-12 pb-10 bg-[#030b1c] text-white">
       <div className="max-w-6xl mx-auto px-4 grid grid-cols-1 md:grid-cols-2 gap-8 items-center">
         <div>
           <motion.h1 initial={{ y: 20, opacity: 0 }} animate={{ y: 0, opacity: 1 }} transition={{ delay: 0.05 }} className="text-4xl sm:text-5xl font-extrabold leading-tight">Hi, I'm <span className="text-indigo-600">Vince</span></motion.h1>
@@ -251,33 +252,33 @@ function Footer() {
   );
 }
 
-function PnCPage() {
-  // A minimal, clean page where you can paste your school portfolio content later
-  return (
-    <div className="min-h-screen flex flex-col">
-      <div className="max-w-4xl mx-auto px-4 py-12">
-        <h1 className="text-3xl font-bold">PnC — School Portfolio</h1>
-        <p className="mt-4 text-slate-700 dark:text-slate-300">This page is reserved for your class portfolio. Replace the content below with your school materials (reports, links, screenshots). The layout is intentionally simple and printer-friendly.</p>
+// function PnCPage() {
+//   // A minimal, clean page where you can paste your school portfolio content later
+//   return (
+//     <div className="min-h-screen flex flex-col">
+//       <div className="max-w-4xl mx-auto px-4 py-12">
+//         <h1 className="text-3xl font-bold">PnC — School Portfolio</h1>
+//         <p className="mt-4 text-slate-700 dark:text-slate-300">This page is reserved for your class portfolio. Replace the content below with your school materials (reports, links, screenshots). The layout is intentionally simple and printer-friendly.</p>
 
-        <div className="mt-8 space-y-6">
-          <div className="p-4 border rounded-lg bg-white dark:bg-slate-800 shadow">
-            <h3 className="font-semibold">Project / Assignment Title</h3>
-            <p className="mt-2 text-sm text-slate-600 dark:text-slate-400">Short description of the project. Add links to GitHub or hosted demos using the buttons on the right.</p>
-            <div className="mt-3 flex gap-3">
-              <a className="px-3 py-1 rounded border" href="#">Demo</a>
-              <a className="px-3 py-1 rounded border" href="#">Repo</a>
-            </div>
-          </div>
+//         <div className="mt-8 space-y-6">
+//           <div className="p-4 border rounded-lg bg-white dark:bg-slate-800 shadow">
+//             <h3 className="font-semibold">Project / Assignment Title</h3>
+//             <p className="mt-2 text-sm text-slate-600 dark:text-slate-400">Short description of the project. Add links to GitHub or hosted demos using the buttons on the right.</p>
+//             <div className="mt-3 flex gap-3">
+//               <a className="px-3 py-1 rounded border" href="#">Demo</a>
+//               <a className="px-3 py-1 rounded border" href="#">Repo</a>
+//             </div>
+//           </div>
 
-          <div className="p-4 border rounded-lg bg-white dark:bg-slate-800 shadow">
-            <h3 className="font-semibold">Another Project</h3>
-            <p className="mt-2 text-sm text-slate-600 dark:text-slate-400">Add more details here for your professor.</p>
-          </div>
-        </div>
-      </div>
-    </div>
-  );
-}
+//           <div className="p-4 border rounded-lg bg-white dark:bg-slate-800 shadow">
+//             <h3 className="font-semibold">Another Project</h3>
+//             <p className="mt-2 text-sm text-slate-600 dark:text-slate-400">Add more details here for your professor.</p>
+//           </div>
+//         </div>
+//       </div>
+//     </div>
+//   );
+// }
 
 export default function App() {
   const { path, push } = usePathRoute();
