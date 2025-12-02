@@ -24,9 +24,7 @@ const PROJECTS = [
   { title: 'Random Quote Generator', img: '/assets/projects/quote-generator.png', live: 'https://quote-generator-al.netlify.app/', code: 'https://github.com/Valloiced/random-quote-generator' },
   { title: 'Simple Pong', img: '/assets/projects/simple-pong.png', live: 'https://not-so-impressive-pong.netlify.app/', code: 'https://github.com/Valloiced/pong' },
   { title: 'Simple Snake Game', img: '/assets/projects/snake-game.png', live: 'https://snake-game-by-vince.netlify.app/', code: 'https://github.com/Valloiced/Snake-game-canvas' },
-  { title: 'TravelTrove', img: '/assets/projects/traveltrove.png', live: 'https://traveltrove-al.netlify.app', code: 'https://github.com/Valloiced/travel-trove' },
-  { title: 'ECHO', img: '/assets/projects/echo.png', live: 'https://echo-game.netlify.app/', code: 'https://github.com/Valloiced/echo-game' },
-];
+ ];
 
 const SKILLS = {
   web: [
@@ -66,7 +64,7 @@ function Header({ onOpenMobile, onNavigate }) {
           <a href="/" onClick={(e) => { e.preventDefault(); onNavigate('/'); }} className="flex items-center gap-2">
             <img src="/assets/portfolio-logo.png" alt="logo" className="w-10 h-10 object-contain rounded" />
             <div className="hidden sm:block">
-              <div className="font-semibold">Vince Sualog</div>
+              <div className="font-semibold">Sheryl Punzalan</div>
               <div className="text-xs text-slate-600 dark:text-slate-400">Full-Stack Web Developer</div>
             </div>
           </a>
@@ -83,7 +81,7 @@ function Header({ onOpenMobile, onNavigate }) {
           <button onClick={onOpenMobile} className="md:hidden p-2 rounded-md hover:bg-slate-100 dark:hover:bg-slate-700">
             <MenuIcon />
           </button>
-          <a href="mailto:vinhs1605@gmail.com" className="hidden sm:inline-block px-3 py-1.5 rounded-md border border-slate-200 dark:border-slate-700 text-sm">Contact</a>
+          <a href="mailto:sherylpunzalan18@gmail.com" className="hidden sm:inline-block px-3 py-1.5 rounded-md border border-slate-200 dark:border-slate-700 text-sm">Contact</a>
         </div>
       </div>
     </header>
@@ -111,7 +109,7 @@ function MobileMenu({ open, onClose, onNavigate }) {
               <button onClick={() => { onNavigate('#skills'); onClose(); }} className="text-left">Skills</button>
               <button onClick={() => { onNavigate('#projects'); onClose(); }} className="text-left">Projects</button>
               <button onClick={() => { onNavigate('/school'); onClose(); }} className="text-left">PnC</button>
-              <a href="mailto:vinhs1605@gmail.com" className="mt-6 px-3 py-2 rounded bg-slate-100 dark:bg-slate-800 text-center">Contact</a>
+              <a href="mailto:sherylpunzalan18@gmail.com" className="mt-6 px-3 py-2 rounded bg-slate-100 dark:bg-slate-800 text-center">Contact</a>
             </nav>
           </div>
           <div onClick={onClose} className="flex-1 bg-black/30" />
@@ -126,12 +124,12 @@ function Hero() {
     <section className="pt-12 pb-10 bg-[#030b1c] text-white">
       <div className="max-w-6xl mx-auto px-4 grid grid-cols-1 md:grid-cols-2 gap-8 items-center">
         <div>
-          <motion.h1 initial={{ y: 20, opacity: 0 }} animate={{ y: 0, opacity: 1 }} transition={{ delay: 0.05 }} className="text-4xl sm:text-5xl font-extrabold leading-tight">Hi, I'm <span className="text-indigo-600">Vince</span></motion.h1>
-          <motion.p initial={{ opacity: 0 }} animate={{ opacity: 1 }} transition={{ delay: 0.2 }} className="mt-4 text-slate-700 dark:text-slate-300 max-w-xl">A first-year college student passionate about building clean, accessible web applications. I focus on maintainable code, helpful UI, and learning by doing.</motion.p>
+          <motion.h1 initial={{ y: 20, opacity: 0 }} animate={{ y: 0, opacity: 1 }} transition={{ delay: 0.05 }} className="text-4xl sm:text-5xl font-extrabold leading-tight">Hi, I'm <span className="text-indigo-600">Sheryl</span></motion.h1>
+          <motion.p initial={{ opacity: 0 }} animate={{ opacity: 1 }} transition={{ delay: 0.2 }} className="mt-4 text-slate-700 dark:text-slate-300 max-w-xl">A third-year college student passionate about building clean, accessible web applications. I focus on maintainable code, helpful UI, and learning by doing.</motion.p>
 
           <div className="mt-6 flex gap-3">
             <a href="#projects" className="inline-flex items-center gap-2 px-4 py-2 rounded-md bg-indigo-600 text-white">See Projects</a>
-            <a href="mailto:vinhs1605@gmail.com" className="inline-flex items-center gap-2 px-4 py-2 rounded-md border">Contact</a>
+            <a href="mailto:sherylpunzalan18@gmail.com" className="inline-flex items-center gap-2 px-4 py-2 rounded-md border">Contact</a>
           </div>
 
           <ul className="mt-6 grid grid-cols-2 gap-2 text-sm text-slate-600">
@@ -171,15 +169,15 @@ function About() {
         </div>
         <div className="md:col-span-2">
           <h2 className="text-2xl font-semibold">About Me</h2>
-          <p className="mt-3 text-slate-700 dark:text-slate-300">A first-year college student aspiring to excel as a Full-stack Developer. Proficient in multiple languages and frameworks, I am dedicated to expanding my skills, seeking innovative projects, and collaborating in tech. My approach prioritizes clarity, accessibility, and learning through building.</p>
+          <p className="mt-3 text-slate-700 dark:text-slate-300">A Third-Year college student aspiring to excel as a Full-stack Developer. Proficient in multiple languages and frameworks, I am dedicated to expanding my skills, seeking innovative projects, and collaborating in tech. My approach prioritizes clarity, accessibility, and learning through building.</p>
           <div className="mt-4">
             <a href="#projects" className="inline-block px-4 py-2 rounded-md bg-indigo-600 text-white">My Projects</a>
           </div>
 
           {/* Add placeholder contact information */}
           <div className="mt-6 text-sm text-slate-500 dark:text-slate-400">
-            <p>Email: <span className="text-white">vinhs1605@gmail.com</span></p>
-            <p>Phone: <span className="text-white">+63 951 644 4109</span></p>
+            <p>Email: <span className="text-white">sherylpunzalan18.com</span></p>
+            <p>Phone: <span className="text-white">+63 966 317 1670</span></p>
             <p>Location: <span className="text-white">Philippines</span></p>
           </div>
         </div>
@@ -255,12 +253,12 @@ function Footer() {
   return (
     <footer className="mt-12 py-8 text-sm text-slate-500">
       <div className="max-w-6xl mx-auto px-4 text-center">
-        <p>© {new Date().getFullYear()} Vince Sualog — Built with React</p>
+        <p>© {new Date().getFullYear()} Sheryl Punzalan — Built with React</p>
 
         {/* Add placeholder contact information in footer */}
         <div className="mt-4 text-sm">
-          <p>Email: <span className="text-white">vinhs1605@gmail.com</span></p>
-          <p>Phone: <span className="text-white">+63 951 644 4109</span></p>
+          <p>Email: <span className="text-white">sherylpunzalan18.com</span></p>
+          <p>Phone: <span className="text-white">+63 966 317 1670</span></p>
           <p>Location: <span className="text-white">Philippines</span></p>
         </div>
       </div>

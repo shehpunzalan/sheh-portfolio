@@ -5,18 +5,30 @@ const schoolWorks = {
   prelims: [
     { title: "Prelim Lab Activity 1", image: "/assets/prelims/Prelim Lab Activity 1.jpg", link: "https://drive.google.com/drive/folders/1auD1jxkWeEMdjZP6SyTUcgUDiEI7WiGZ?usp=drive_link" },
     { title: "Prelim Lab Activity 2", image: "/assets/prelims/Prelim Lab Activity 2.jpg", link: "https://drive.google.com/drive/folders/1auD1jxkWeEMdjZP6SyTUcgUDiEI7WiGZ?usp=drive_link" },
+    { title: "Prelim Lab Activity 3", image: "/assets/prelims/Prelim Lab Activity 3.jpg", link: "https://drive.google.com/drive/folders/16lB19qIwc5ciuTdZMQLd__9lDkL1gtWm?usp=drive_link" },
     { title: "Prelim Quiz 1", image: "/assets/prelims/Prelim Quiz 1.jpg", link: "https://drive.google.com/drive/folders/1auD1jxkWeEMdjZP6SyTUcgUDiEI7WiGZ?usp=drive_link" },
+    { title: "Prelim Quiz 2", image: "/assets/prelims/Prelim Quiz 2.jpg", link: "https://drive.google.com/drive/folders/1auD1jxkWeEMdjZP6SyTUcgUDiEI7WiGZ?usp=drive_link" },
+    { title: "Prelim Lab Exam", image: "/assets/prelims/Prelim Lab Exam.jpg", link: "https://drive.google.com/drive/folders/1auD1jxkWeEMdjZP6SyTUcgUDiEI7WiGZ?usp=drive_link" },
     { title: "Prelim Exam", image: "/assets/prelims/Prelim Exam.jpg", link: "https://drive.google.com/drive/folders/1auD1jxkWeEMdjZP6SyTUcgUDiEI7WiGZ?usp=drive_link" },
   ],
   midterms: [
     { title: "Midterm Practice 1", image: "/assets/midterms/Midterm Practice 1.png", link: "https://drive.google.com/drive/folders/1auD1jxkWeEMdjZP6SyTUcgUDiEI7WiGZ?usp=drive_link" },
     { title: "Midterm Lab Activity 1", image: "/assets/midterms/Midterm Lab Activity 1.png", link: "https://drive.google.com/drive/folders/1auD1jxkWeEMdjZP6SyTUcgUDiEI7WiGZ?usp=drive_link" },
-    { title: "Midterm Exam", image: "/assets/midterms/Midterm Exam.jpg", link: "https://drive.google.com/drive/folders/1auD1jxkWeEMdjZP6SyTUcgUDiEI7WiGZ?usp=drive_link" },
+    { title: "Midterm Lab Activity 1 Output", image: "/assets/midterms/Midterm Lab Activity 1 - code.jpg", link: "https://drive.google.com/drive/folders/1auD1jxkWeEMdjZP6SyTUcgUDiEI7WiGZ?usp=drive_link" },
+    { title: "Midterm Lab Activity 2", image: "/assets/midterms/Midterm Lab Activity 2.png", link: "https://drive.google.com/drive/folders/1auD1jxkWeEMdjZP6SyTUcgUDiEI7WiGZ?usp=drive_link" },
+    { title: "Midterm Lab Activity 2 Output", image: "/assets/midterms/Midterm Lab Activity 2 - code.jpg", link: "https://drive.google.com/drive/folders/1auD1jxkWeEMdjZP6SyTUcgUDiEI7WiGZ?usp=drive_link" },
+    { title: "Midterm Lab Activity 3", image: "/assets/midterms/Midterm Lab Activity 3.png", link: "https://drive.google.com/drive/folders/1auD1jxkWeEMdjZP6SyTUcgUDiEI7WiGZ?usp=drive_link" },
+    { title: "Midterm Lab Activity 3 Output", image: "/assets/midterms/Midterm Lab Activity 3 - code.jpg", link: "https://drive.google.com/drive/folders/1auD1jxkWeEMdjZP6SyTUcgUDiEI7WiGZ?usp=drive_link" },
+    { title: "Midterm Quiz 1", image: "/assets/midterms/Midterm Practice 2.png", link: "https://drive.google.com/drive/folders/1auD1jxkWeEMdjZP6SyTUcgUDiEI7WiGZ?usp=drive_link" },
+    { title: "Midterm Lab Exam", image: "/assets/midterms/Midterm Practice 3.png", link: "https://drive.google.com/drive/folders/1auD1jxkWeEMdjZP6SyTUcgUDiEI7WiGZ?usp=drive_link" },
+    { title: "Midterm Lab Exam Output", image: "/assets/midterms/Midterm Lab Exam - code.jpg", link: "https://drive.google.com/drive/folders/1auD1jxkWeEMdjZP6SyTUcgUDiEI7WiGZ?usp=drive_link" },
+    { title: "Midterm Exam", image: "/assets/midterms/Midterm Exam.jpg", link: "https://drive.google.com/drive/folders/1auD1jxkWeEMdjZP6SyTUcgUDiEI7WiGZ?usp=drive_link" }, 
   ],
   finals: [
-    { title: "Finals Activity 1 - 50% Wireframe", image: "/assets/finals/Finals Activity 1.png", link: "https://drive.google.com/drive/folders/1auD1jxkWeEMdjZP6SyTUcgUDiEI7WiGZ?usp=drive_link" },
-    { title: "Finals Assignment 1 - 50% Wireframe", image: "/assets/finals/Finals Assignment 1.png", link: "https://drive.google.com/drive/folders/1auD1jxkWeEMdjZP6SyTUcgUDiEI7WiGZ?usp=drive_link" },
-    { title: "Finals Activity 2 - 100% Wireframe", image: "/assets/finals/Finals Activity 2.png", link: "https://drive.google.com/drive/folders/1auD1jxkWeEMdjZP6SyTUcgUDiEI7WiGZ?usp=drive_link" },
+    { title: "Finals  Lab Activity 1", image: "/assets/finals/Finals Activity 1.png", link: "https://drive.google.com/drive/folders/1auD1jxkWeEMdjZP6SyTUcgUDiEI7WiGZ?usp=drive_link" },
+    { title: "Finals Lab Activity 1 Output", image: "/assets/finals/Finals Activity 2.png", link: "https://drive.google.com/drive/folders/1auD1jxkWeEMdjZP6SyTUcgUDiEI7WiGZ?usp=drive_link" },
+    { title: "Finals Lab Activity 2", image: "/assets/finals/Finals Activity 3.png", link: "https://drive.google.com/drive/folders/1auD1jxkWeEMdjZP6SyTUcgUDiEI7WiGZ?usp=drive_link" },
+    { title: "Finals Lab Activity 2 Output", image: "/assets/finals/Finals Assignment 1.png", link: "https://drive.google.com/drive/folders/1auD1jxkWeEMdjZP6SyTUcgUDiEI7WiGZ?usp=drive_link" },
   ]
 };
 
@@ -48,7 +60,7 @@ function PnCPage() {
     <div className="min-h-screen flex flex-col">
       <div className="max-w-4xl mx-auto px-4 py-12">
         <h1 className="text-3xl font-bold">PnC — School Portfolio</h1>
-        <p className="mt-4 text-slate-700 dark:text-slate-300">This page is reserved for your class portfolio. Select the term (Prelims, Midterms, Finals) to see your school works.</p>
+        <p className="mt-4 text-slate-700 dark:text-slate-300">This page is reserved for my class portfolio. Select the term (Prelims, Midterms, Finals) to see my school works.</p>
 
         {/* Tabs for Prelims, Midterms, and Finals */}
         <div className="mt-8 space-y-6">
